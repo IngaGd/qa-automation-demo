@@ -36,3 +36,11 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+### Reports ###
+reports/
+logs/
+screenshots/
+
+### Drivers ###
+src/test/resources/drivers/
