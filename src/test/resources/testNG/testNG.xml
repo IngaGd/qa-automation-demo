@@ -1,0 +1,14 @@
+<suite name="TDL School Exam test suite">
+    <test name = "PetStore tests">
+        <parameter name = "configFile" value = "petStore.properties"/>
+        <classes>
+            <class name = "testScripts.PetStoreTest"/>
+        </classes>
+    </test>
+    <test name = "GlobalSqa tests">
+        <parameter name = "configFile" value = "globalSqa.properties"/>
+        <classes>
+            <class name = "testScripts.GlobalSgaPageTest" />
+        </classes>
+    </test>
+</suite>
